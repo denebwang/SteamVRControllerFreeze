@@ -1,0 +1,25 @@
+# 构建与发布产物目录
+build/
+build-*/
+dist/
+out/
+cmake-build-*/
+_tmp_*/
+*.zip
+*.log
+*.bak.*
+
+# IDE 与本地配置
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.sln.docstates
+
+# 编译中间文件与调试符号
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exp

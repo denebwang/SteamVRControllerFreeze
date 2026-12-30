@@ -1,0 +1,22 @@
+{
+  "source": "builtin",
+  "applications": [
+    {
+      "app_key": "local.steamvr.controllerfreeze",
+      "launch_type": "binary",
+      "binary_path_windows": "ControllerFreezeApp.exe",
+      "arguments": "--autolaunch --minimized",
+      "is_dashboard_overlay": true,
+      "strings": {
+        "en_us": {
+          "name": "SteamVR Controller Freeze",
+          "description": "Freeze SteamVR controller pose and lock thumbstick drift while keeping SteamVR Dashboard interaction"
+        },
+        "zh_cn": {
+          "name": "SteamVR 控制器冻结工具",
+          "description": "定时冻结手柄位姿并锁定摇杆防漂移，同时保持 SteamVR 菜单交互"
+        }
+      }
+    }
+  ]
+}
